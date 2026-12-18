@@ -1,0 +1,11 @@
+services:
+  web-pegawai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: https://api.sdnragunan14pagi.sch.id/api
+    container_name: web-pegawai-app
+    restart: unless-stopped
+    ports:
+      - "3001:80"
